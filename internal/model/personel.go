@@ -3,10 +3,19 @@ package model
 import "time"
 
 type Personel struct {
-	ID      int
-	Isim    string
-	Soyisim string
-	Tur     string
+	ID            int
+	Isim          string
+	Soyisim       string
+	GirisTarihi   time.Time
+	Cinsiyet      string
+	DogumTarih    time.Time
+	Tur           string
+	UcusSaat      int
+	LisansNo      string
+	Rutbe         string
+	YabanciDiller string
+	SertifikaNo   string
+	Alan          string
 }
 
 type Gorev struct {

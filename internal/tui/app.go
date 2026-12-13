@@ -19,6 +19,7 @@ const (
 	ekranPersonelAta
 	ekranGorevListe
 	ekranBagaj
+	ekranPersonel
 )
 
 type gitMsg struct {
@@ -65,6 +66,7 @@ func Yeni(db *pgxpool.Pool) tea.Model {
 			ekranPersonelAta: yeniPersonelAta(s),
 			ekranGorevListe:  yeniGorevListe(s),
 			ekranBagaj:       yeniBagaj(s),
+			ekranPersonel:    yeniPersonel(s),
 		},
 	}
 }

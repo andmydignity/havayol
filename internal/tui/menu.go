@@ -23,6 +23,7 @@ func yeniMenu() *menu {
 			{"Uçuşlar", ekranUcusListe},
 			{"Yolcular", ekranYolcu},
 			{"Biletler", ekranBiletListe},
+			{"Personeller", ekranPersonel},
 			{"Görevler", ekranGorevListe},
 			{"Bagaj", ekranBagaj},
 			{"Çıkış", -1},
