@@ -21,6 +21,7 @@ func yeniMenu() *menu {
 	return &menu{
 		ogeler: []menuOgesi{
 			{"Uçuşlar", ekranUcusListe},
+			{"Havayolları", ekranHavayolu},
 			{"Yolcular", ekranYolcu},
 			{"Biletler", ekranBiletListe},
 			{"Personeller", ekranPersonel},

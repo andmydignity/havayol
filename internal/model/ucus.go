@@ -32,6 +32,8 @@ type Ucak struct {
 }
 
 type Havayolu struct {
-	ID int
-	Ad string
+	ID         int
+	Ad         string
+	KurulusYil int
+	Ulke       string
 }

@@ -20,6 +20,7 @@ const (
 	ekranGorevListe
 	ekranBagaj
 	ekranPersonel
+	ekranHavayolu
 )
 
 type gitMsg struct {
@@ -33,6 +34,7 @@ type Servisler struct {
 	Bilet    *repository.BiletRepo
 	Personel *repository.PersonelRepo
 	Bagaj    *repository.BagajRepo
+	Havayolu *repository.HavayoluRepo
 }
 
 type ekran interface {
@@ -53,6 +55,7 @@ func Yeni(db *pgxpool.Pool) tea.Model {
 		Bilet:    repository.NewBiletRepo(db),
 		Personel: repository.NewPersonelRepo(db),
 		Bagaj:    repository.NewBagajRepo(db),
+		Havayolu: repository.NewHavayoluRepo(db),
 	}
 	return &uygulama{
 		aktif: ekranMenu,
@@ -67,6 +70,7 @@ func Yeni(db *pgxpool.Pool) tea.Model {
 			ekranGorevListe:  yeniGorevListe(s),
 			ekranBagaj:       yeniBagaj(s),
 			ekranPersonel:    yeniPersonel(s),
+			ekranHavayolu:    yeniHavayolu(s),
 		},
 	}
 }
